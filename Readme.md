@@ -8,7 +8,7 @@ RANSOMTRAP: PROACTIVE DECEPTION-BASED RANSOMWARE DEFENSE
 PROBLEM STATEMENT
 Traditional antivirus and EDR tools rely on virus signatures or post-execution behavior analysis. By the time a zero-day ransomware attack is detected, critical user files are already encrypted and lost.
 
-HELLO THIS IS MEEEEEEEEEEEEE
+HELLO THIS IS MEEEEEEEEEEEEEE
 OUR SOLUTION
 > Instead of continuously scanning the disk, RansomTrap uses cyber deception:
 
