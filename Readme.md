@@ -4,11 +4,10 @@ RANSOMTRAP: PROACTIVE DECEPTION-BASED RANSOMWARE DEFENSE
 
 > Instead of relying on traditional reactive signature matching or CPU-heavy continuous disk scanning, RansomTrap uses strategic canary tripwires paired with low-level OS event hooks to achieve sub-15 millisecond threat termination with zero user data loss.
 
-
 PROBLEM STATEMENT
 Traditional antivirus and EDR tools rely on virus signatures or post-execution behavior analysis. By the time a zero-day ransomware attack is detected, critical user files are already encrypted and lost.
 
-HELLO THIS IS MEEEEEEEEEEEEEEEEEEEEEEE
+HELLO THIS IS MEEEEEEEEEEEEEEEEEEEEEE
 OUR SOLUTION
 > Instead of continuously scanning the disk, RansomTrap uses cyber deception:
 
