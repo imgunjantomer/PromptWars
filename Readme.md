@@ -35,7 +35,7 @@ KEY HIGHLIGHTS
 
 3. Genuine Data Loss: 0%
 
-4. Zero-Day Ready: Works without needing prior malware signatures
+4. Zero-Day Ready: Works without needing prior malware signatures.
 
 
 TECH STACK
